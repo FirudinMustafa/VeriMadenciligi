@@ -143,17 +143,18 @@ def yaz():
 
     h1('2. Proje Yönetimi')
     h('2.1 Zaman çizelgesi')
-    tab(['Hafta', 'Görev', 'Sorumlu'], [
-        ['9–10', 'Soru, veri seti ve proje önerisi (26.11.2026)', 'Ortak'],
-        ['10–11', 'Veri sözlüğü, dağılımlar, temizleme', 'Uğur'],
-        ['11–12', 'İki seçim yolu, modeller ve hiperparametre ayarı', 'Her üye kendi yolu'],
-        ['13', 'Karşılaştırma, hata ve önem analizi', 'Firudin ve Uğur'],
-        ['14–Finaller', 'Rapor, README, sunum, GitHub ve ALMS teslimi', 'Ortak']], 9, [2.6, 10.2, 4])
+    tab(['Hafta', 'Görev', 'Sorumlu', 'Tarihler (plan)'], [
+        ['9–10', 'Soru, veri seti ve proje önerisi (26.11.2026)', 'Ortak', '16–29.11.2026'],
+        ['10–11', 'Veri sözlüğü, dağılımlar, temizleme', 'Uğur', '23.11–06.12.2026'],
+        ['11–12', 'İki seçim yolu, modeller ve hiperparametre ayarı', 'Her üye kendi yolu', '30.11–13.12.2026'],
+        ['13', 'Karşılaştırma, hata ve önem analizi', 'Firudin ve Uğur', '14–20.12.2026'],
+        ['14–Finaller', 'Rapor, README, sunum, GitHub ve ALMS teslimi', 'Ortak', '21.12.2026 ve sonrası']], 9, [2.2, 7.8, 3.2, 3.6])
     p('Plandan sapma: Öneride algoritmaları üyeler arasında paylaşmıştık. Modelleme aşaması ölçütleri her üyeden kukla, en az iki temel ve en az iki topluluk modeli istediği için paylaşımı öznitelik seçim yoluna göre yeniden yaptık.')
     h('2.2 Roller ve katkı beyanı')
     tab(['Ekip üyesi', 'Katkı'], [
         ['Uğur Kaynar', 'Veri hazırlığı ve keşifsel analiz; ANOVA F ile öznitelik seçimi; bu yolda beş modelin eğitimi; lojistik katsayı analizi; rapor §1, §4–6 ve README; defter 1.'],
-        ['Firudin Mustafayev', 'Ağaç tabanlı öznitelik seçimi; bu yolda beş modelin eğitimi; hata, alt grup ve permütasyon önemi analizi; rapor §7–10; defter 2.']], 9, [3.8, 13])
+        ['Firudin Mustafayev', 'Ağaç tabanlı öznitelik seçimi; bu yolda beş modelin eğitimi; hata, alt grup ve permütasyon önemi analizi; rapor §7–10; defter 2.'],
+        ['Ortak', 'Araştırma sorusu ve veri seti seçimi; rapor §2, §3, §11 ve §12; sunum videosu; GitHub ve ALMS teslimi.']], 9, [3.8, 13])
     h('2.3 Teslimler')
     p('Rapor (PDF), proje önerisi, iki numaralı notebook, Python dosyaları, README, veri sözlüğü, veri indirme betiği, sonuç dosyaları ve sunum (.mp4). Aynı dosyalar GitHub deposunda ve ALMS’ye yüklenen tek ZIP içinde yer alır.')
 
@@ -203,7 +204,7 @@ def yaz():
     fig('korelasyon', f'Şekil 4. Spearman korelasyonları. En yüksek üç çift: {cift}. Bilginin bir kısmı tekrar ettiği için daha küçük öznitelik kümelerini denemeye karar verdik.', 11.5)
 
     h1('6. Veri Hazırlığı')
-    p('Ekip tek bir ortak hazırlık prosedürü kullanır (deney.py, hazirla işlevi). Veriden öğrenilen her adım scikit-learn Pipeline [5] içinde, yalnızca ilgili eğitim katından öğrenilir.')
+    p('Ekip tek bir ortak hazırlık prosedürü kullanır (deney.py, hazirla işlevi). Veriden öğrenilen her adım scikit-learn Pipeline [4] içinde, yalnızca ilgili eğitim katından öğrenilir.')
     h('6.1 Temizleme')
     p('Sütun adları, kayıt sayısı ve hedef etiketleri otomatik denetlenir. Tekrarlanan kayıt bulunmadığından satır silinmedi; iki tanımlayıcı sütun çıkarıldı.')
     h('6.2 Eksik değerler')
@@ -228,7 +229,7 @@ def yaz():
         ['Kukla', 'Alt sınır', 'Çoğunluk tahmininin düzeyi', '–', '–'],
         ['Lojistik regresyon', 'Temel', 'Yorumlanabilir doğrusal referans', 'C = 0,1 / 1', '1'],
         ['Karar ağacı', 'Temel', 'Eşikler ve etkileşimler', 'Derinlik 8 / 16', '16'],
-        ['Rastgele orman (RF) [4]', 'Topluluk', 'Tek ağacın değişkenliğini azaltır', 'Derinlik 14 / sınırsız', 'sınırsız'],
+        ['Rastgele orman (RF) [5]', 'Topluluk', 'Tek ağacın değişkenliğini azaltır', 'Derinlik 14 / sınırsız', 'sınırsız'],
         ['Extra Trees (ET)', 'Topluluk', 'Rastgele eşiklerle daha fazla çeşitlilik', 'Derinlik 14 / sınırsız', 'sınırsız']], 9, [3.8, 2, 4.8, 3.8, 2.4])
     h('7.3 Hiperparametre ayarı')
     p('GridSearchCV yalnızca eğitim verisinde, ortalama makro F1’i en yüksek ayarı seçti; üç yolda da aynı ayarlar kazandı. Topluluk modelleri 64 ağaç ve yaprak başına en az 2 örnek kullanır. Kendi bilgisayarımızda uzun sürmemesi için az sayıda ayar denedik.')
@@ -304,8 +305,8 @@ def yaz():
         '[1] T. J. Klein, “Airline Passenger Satisfaction,” Kaggle, 2020. [Çevrimiçi]. Erişim: https://www.kaggle.com/datasets/teejmahal20/airline-passenger-satisfaction',
         '[2] E. Doğan ve A. Bozkurt, “Airline Passenger Satisfaction in the Digital Era: An Analysis Using Random Forest,” Journal of Aviation, cilt 10, sayı 2, ss. 301–308, 2026, doi: 10.30518/jav.1887960.',
         '[3] I. Mittal, A. Kedia, A. Nalini, A. Sharma, S. Jain ve M. K. Gourisaria, “Predicting Airline Passenger Satisfaction Using Machine Learning: A Comparative Evaluation,” 2026 5th Int. Conf. on Sentiment Analysis and Deep Learning (ICSADL), 2026, ss. 1109–1115, doi: 10.1109/ICSADL67539.2026.11451771.',
-        '[4] L. Breiman, “Random Forests,” Machine Learning, cilt 45, ss. 5–32, 2001, doi: 10.1023/A:1010933404324.',
-        '[5] F. Pedregosa ve ark., “Scikit-learn: Machine Learning in Python,” Journal of Machine Learning Research, cilt 12, ss. 2825–2830, 2011.']:
+        '[4] F. Pedregosa ve ark., “Scikit-learn: Machine Learning in Python,” Journal of Machine Learning Research, cilt 12, ss. 2825–2830, 2011.',
+        '[5] L. Breiman, “Random Forests,” Machine Learning, cilt 45, ss. 5–32, 2001, doi: 10.1023/A:1010933404324.']:
         p(k)
 
     h1('Ek A. Veri sözlüğü', True)
