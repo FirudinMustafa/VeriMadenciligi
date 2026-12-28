@@ -1,0 +1,1 @@
+Python 3.12.10, sklearn 1.6.1, pandas 2.2.3, NumPy 2.2.6, Windows-11-10.0.26300-SP0, Intel64 Family 6 Model 141 Stepping 1, GenuineIntel, süre 5.5 dk.

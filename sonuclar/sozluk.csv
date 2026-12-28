@@ -1,0 +1,26 @@
+﻿Sütun,Anlam,Tür,Birim veya değer,Eksik % (eğitim),Rol
+Age,Yaş,sayısal,yıl,0.0,girdi
+Flight Distance,Uçuş mesafesi,sayısal,birim belirtilmemiş,0.0,girdi
+Departure Delay in Minutes,Kalkış gecikmesi,sayısal,dk,0.0,girdi
+Arrival Delay in Minutes,Varış gecikmesi,sayısal,dk,0.2984,girdi
+Gender,Cinsiyet,nominal,Female / Male,0.0,girdi
+Customer Type,Müşteri bağlılığı,nominal,Loyal Customer / disloyal Customer,0.0,girdi
+Type of Travel,Yolculuk amacı,nominal,Business travel / Personal Travel,0.0,girdi
+Class,Kabin sınıfı,nominal,Business / Eco / Eco Plus,0.0,girdi
+Inflight wifi service,Wi-Fi,sıralı,"1–5, 0 uygulanamaz",0.0,girdi
+Departure/Arrival time convenient,Saat uygunluğu,sıralı,"0 ayrı, 1–5 puan",0.0,girdi
+Ease of Online booking,Çevrim içi rezervasyon,sıralı,"0 ayrı, 1–5 puan",0.0,girdi
+Gate location,Kapı konumu,sıralı,"0 ayrı, 1–5 puan",0.0,girdi
+Food and drink,Yiyecek ve içecek,sıralı,"0 ayrı, 1–5 puan",0.0,girdi
+Online boarding,Çevrim içi biniş,sıralı,"0 ayrı, 1–5 puan",0.0,girdi
+Seat comfort,Koltuk rahatlığı,sıralı,"0 ayrı, 1–5 puan",0.0,girdi
+Inflight entertainment,Eğlence,sıralı,"0 ayrı, 1–5 puan",0.0,girdi
+On-board service,Uçak içi hizmet,sıralı,"0 ayrı, 1–5 puan",0.0,girdi
+Leg room service,Diz mesafesi,sıralı,"0 ayrı, 1–5 puan",0.0,girdi
+Baggage handling,Bagaj,sıralı,"0 ayrı, 1–5 puan",0.0,girdi
+Checkin service,Kontuar işlemleri,sıralı,"0 ayrı, 1–5 puan",0.0,girdi
+Inflight service,Uçuş hizmeti,sıralı,"0 ayrı, 1–5 puan",0.0,girdi
+Cleanliness,Temizlik,sıralı,"0 ayrı, 1–5 puan",0.0,girdi
+Unnamed: 0,Satır dizini,sayısal,indeks,0.0,dışarıda
+id,Kayıt numarası,sayısal,indeks,0.0,dışarıda
+satisfaction,Genel memnuniyet,nominal,neutral or dissatisfied / satisfied,0.0,hedef

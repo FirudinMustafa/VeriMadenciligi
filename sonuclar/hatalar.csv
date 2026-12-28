@@ -1,0 +1,7 @@
+Class,Type of Travel,size,mean
+Business,Business travel,11979,0.02270640287169213
+Business,Personal Travel,516,0.03488372093023256
+Eco,Business travel,5047,0.06657420249653259
+Eco,Personal Travel,6517,0.043885223262237226
+Eco Plus,Business travel,1012,0.05632411067193676
+Eco Plus,Personal Travel,905,0.023204419889502764
